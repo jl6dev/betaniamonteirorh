@@ -5,7 +5,7 @@
   Troque cada URL de formulário pelo link real (Google Forms, Microsoft Forms etc.).
 */
 window.SITE_CONFIG = {
-  whatsapp: "5581991936153",
+  whatsapp: "5581986620035",
   forms: {
     talentos: "https://forms.gle/LzKna6J7q9Fg7YKh9",
     carretas: "https://forms.gle/cVieEK8irkxtreqH7",
