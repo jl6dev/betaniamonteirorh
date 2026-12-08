@@ -1,14 +1,72 @@
-/*
-  CONFIGURAÇÕES DO SITE — Betania Monteiro RH
-  Edite este arquivo para trocar WhatsApp e formulários.
-  WhatsApp: código do país + DDD + número, apenas dígitos. Ex.: 5581999999999
-  Troque cada URL de formulário pelo link real (Google Forms, Microsoft Forms etc.).
-*/
+
 window.SITE_CONFIG = {
-  whatsapp: "5581986620035",
-  forms: {
-    talentos: "https://forms.gle/LzKna6J7q9Fg7YKh9",
-    carretas: "https://forms.gle/cVieEK8irkxtreqH7",
-    estagio: "https://forms.gle/ahXndja9jri67i138",
-  }
+
+    whatsapp: "5581986620035",
+
+    forms: {
+        talentos: "https://forms.gle/LzKna6J7q9Fg7YKh9",
+        carretas: "https://forms.gle/cVieEK8irkxtreqH7",
+        estagio: "https://forms.gle/ahXndja9jri67i138"
+    },
+
+    grupos: [
+
+        // ==================================
+        // REGIÃO NORTE
+        // ==================================
+
+        {
+            nome: "Cardiologia",
+            especialidade: "Cardiologia",
+            regiao: "Norte",
+            link: "", // COLE O LINK AQUI
+            ativo: true
+        },
+
+        {
+            nome: "Ginecologia",
+            especialidade: "Ginecologia",
+            regiao: "Norte",
+            link: "", // COLE O LINK AQUI
+            ativo: true
+        },
+
+        {
+            nome: "Ultrassonografia",
+            especialidade: "Ultrassonografia",
+            regiao: "Norte",
+            link: "", // COLE O LINK AQUI
+            ativo: true
+        },
+
+        // ==================================
+        // REGIÃO NORDESTE
+        // ==================================
+
+        {
+            nome: "Cardiologia",
+            especialidade: "Cardiologia",
+            regiao: "Nordeste",
+            link: "", // COLE O LINK AQUI
+            ativo: true
+        },
+
+        {
+            nome: "Ginecologia",
+            especialidade: "Ginecologia",
+            regiao: "Nordeste",
+            link: "", // COLE O LINK AQUI
+            ativo: true
+        },
+
+        {
+            nome: "Ultrassonografia",
+            especialidade: "Ultrassonografia",
+            regiao: "Nordeste",
+            link: "", // COLE O LINK AQUI
+            ativo: true
+        }
+
+    ]
+
 };
